@@ -41,7 +41,7 @@
   // ---------- Data ----------
   const DECKS = [
     { id: "n5", name: "N5 · 200 từ" },
-    { id: "minna", name: "Minna no Nihongo · Bài 1–6" },
+    { id: "minna", name: "Minna · Bài 1–6" },
   ];
   const deckOf = (w) => w.deck || "n5";
   let allWords = [];
