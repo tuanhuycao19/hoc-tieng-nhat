@@ -7,6 +7,7 @@
   // ---------- State & storage ----------
   const makeDefaults = () => ({
     currentId: null,
+    deck: "n5",
     group: "all",
     shuffle: false,
     order: null,        // shuffled list of ids
@@ -38,7 +39,13 @@
   };
 
   // ---------- Data ----------
-  let words = [];
+  const DECKS = [
+    { id: "n5", name: "N5 · 200 từ" },
+    { id: "minna", name: "Minna no Nihongo · Bài 1–6" },
+  ];
+  const deckOf = (w) => w.deck || "n5";
+  let allWords = [];
+  let words = [];     // words of the current deck
   let byId = new Map();
   let list = [];      // current filtered/ordered list of words
   let pos = 0;
@@ -46,8 +53,9 @@
   fetch("words.json")
     .then((r) => r.json())
     .then((data) => {
-      words = data;
-      byId = new Map(words.map((w) => [w.id, w]));
+      allWords = data;
+      byId = new Map(allWords.map((w) => [w.id, w]));
+      initDecks();
       initGroups();
       applySettingsUI();
       buildList();
@@ -55,7 +63,41 @@
     })
     .catch(() => { $("word").textContent = "Lỗi tải dữ liệu"; });
 
+  function initDecks() {
+    const sel = $("deck");
+    sel.innerHTML = "";
+    DECKS.forEach((d) => {
+      const o = document.createElement("option");
+      o.value = d.id; o.textContent = d.name; sel.appendChild(o);
+    });
+    if (!DECKS.some((d) => d.id === state.deck)) state.deck = "n5";
+    sel.value = state.deck;
+    words = allWords.filter((w) => deckOf(w) === state.deck);
+    sel.addEventListener("change", () => setDeck(sel.value));
+  }
+
+  function setDeck(id, keepCurrent = false) {
+    state.deck = id;
+    $("deck").value = id;
+    words = allWords.filter((w) => deckOf(w) === id);
+    state.group = "all";
+    state.order = state.shuffle ? shuffled(words.map((w) => w.id)) : null;
+    if (!keepCurrent) state.currentId = null;
+    fillGroups();
+    buildList();
+    render();
+  }
+
   function initGroups() {
+    fillGroups();
+    $("group").addEventListener("change", () => {
+      state.group = $("group").value;
+      buildList();
+      render();
+    });
+  }
+
+  function fillGroups() {
     const sel = $("group");
     const groups = [...new Set(words.map((w) => w.group))];
     sel.innerHTML = "";
@@ -66,17 +108,13 @@
     groups.forEach((g) => add(g, `${g} (${words.filter((w) => w.group === g).length})`));
     sel.value = state.group;
     if (sel.value !== state.group) { state.group = "all"; sel.value = "all"; }
-    sel.addEventListener("change", () => {
-      state.group = sel.value;
-      buildList();
-      render();
-    });
   }
 
   function buildList() {
     let base = words;
     if (state.shuffle) {
-      const valid = Array.isArray(state.order) && state.order.length === words.length;
+      const valid = Array.isArray(state.order) && state.order.length === words.length &&
+        state.order.every((id) => deckOf(byId.get(id) || {}) === state.deck);
       if (!valid) state.order = shuffled(words.map((w) => w.id));
       base = state.order.map((id) => byId.get(id)).filter(Boolean);
     }
@@ -281,7 +319,7 @@
   async function speak(w, slow = false, btn = $("btnSpeak")) {
     if (!w) return;
     // Read the kana: it always gives the right pronunciation, while kanji can have several readings.
-    const text = w.kana || w.word;
+    const text = (w.kana || w.word).replace(/[～〜]/g, "");
     const rate = slow ? 0.55 : 0.9;
     try {
       setPlaying(btn, true);
@@ -481,6 +519,8 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 
   function jumpTo(id) {
+    const w = byId.get(id);
+    if (w && deckOf(w) !== state.deck) { state.currentId = id; setDeck(deckOf(w), true); }
     let i = list.findIndex((w) => w.id === id);
     if (i < 0) { state.group = "all"; $("group").value = "all"; buildList(); i = list.findIndex((w) => w.id === id); }
     pos = Math.max(0, i);
@@ -489,12 +529,13 @@
   }
 
   function renderHistory() {
-    const seenCount = Object.keys(state.seen).length;
-    const learnedCount = Object.keys(state.learned).length;
+    const inDeck = (id) => { const w = byId.get(Number(id)); return w && deckOf(w) === state.deck; };
+    const seenCount = Object.keys(state.seen).filter(inDeck).length;
+    const learnedCount = Object.keys(state.learned).filter(inDeck).length;
     const dayKeys = Object.keys(state.days).sort().reverse();
     $("stats").innerHTML = `
       <div class="stat"><b>${seenCount}</b><span>từ đã xem / ${words.length}</span></div>
-      <div class="stat"><b>${learnedCount}</b><span>từ đã thuộc</span></div>
+      <div class="stat"><b>${learnedCount}</b><span>từ đã thuộc / ${words.length}</span></div>
       <div class="stat"><b>${dayKeys.length}</b><span>ngày đã học</span></div>`;
 
     const days = $("days");
@@ -538,7 +579,7 @@
   $("btnReset").addEventListener("click", () => {
     if (!confirm("Xoá toàn bộ lịch sử học và danh sách đã thuộc?")) return;
     // Personal notes are the user's own writing, so keep them
-    state = { ...makeDefaults(), group: state.group, hide: state.hide, hideMeaning: state.hideMeaning, autoSpeak: state.autoSpeak,
+    state = { ...makeDefaults(), deck: state.deck, group: state.group, hide: state.hide, hideMeaning: state.hideMeaning, autoSpeak: state.autoSpeak,
               guide: state.guide, pen: state.pen, notes: state.notes };
     lastRecordedId = null;
     buildList();

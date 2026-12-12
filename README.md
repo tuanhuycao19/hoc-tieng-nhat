@@ -1,6 +1,9 @@
 # Học Tiếng Nhật N5
 
-Ứng dụng web flashcard 200 từ vựng JLPT N5, tối ưu cho máy tính bảng.
+Ứng dụng web flashcard từ vựng tiếng Nhật, tối ưu cho máy tính bảng. Có 2 bộ từ (chọn ở góc trên bên trái):
+
+- **N5 · 200 từ**: từ vựng JLPT N5, chia theo chủ đề
+- **Minna no Nihongo · Bài 1–6**: 274 từ, chia theo từng bài
 
 - Chữ lớn: từ tiếng Nhật, cách đọc (kana), phiên âm romaji, nghĩa tiếng Việt
 - NEXT / PREV (nút, vuốt ngang trên thẻ, hoặc phím ← →)
@@ -8,7 +11,7 @@
 - Lưu lịch sử học trong trình duyệt (localStorage): từ đã xem, theo ngày, đã thuộc
 - Lọc theo nhóm, xáo trộn, chế độ che đáp án
 
-Dữ liệu từ vựng nằm trong `words.json`.
+Dữ liệu từ vựng nằm trong `words.json` (từ có `"deck": "minna"` thuộc bộ Minna, id từ 1001; còn lại là bộ N5).
 
 ## Chạy thử
 
