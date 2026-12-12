@@ -1598,5 +1598,2471 @@
   "romaji": "ikura",
   "meaning": "bao nhiêu tiền",
   "group": "Phó từ & từ hỏi"
+ },
+ {
+  "id": 1001,
+  "word": "私",
+  "kana": "わたし",
+  "romaji": "watashi",
+  "meaning": "tôi",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1002,
+  "word": "私たち",
+  "kana": "わたしたち",
+  "romaji": "watashitachi",
+  "meaning": "chúng tôi",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1003,
+  "word": "あなた",
+  "kana": "あなた",
+  "romaji": "anata",
+  "meaning": "bạn, anh, chị",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1004,
+  "word": "あの人",
+  "kana": "あのひと",
+  "romaji": "ano hito",
+  "meaning": "người kia, người đó",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1005,
+  "word": "あの方",
+  "kana": "あのかた",
+  "romaji": "ano kata",
+  "meaning": "vị kia (cách nói lịch sự của あの人)",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1006,
+  "word": "皆さん",
+  "kana": "みなさん",
+  "romaji": "minasan",
+  "meaning": "các bạn, mọi người",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1007,
+  "word": "～さん",
+  "kana": "さん",
+  "romaji": "-san",
+  "meaning": "anh, chị, ông, bà (gọi lịch sự sau tên)",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1008,
+  "word": "～ちゃん",
+  "kana": "ちゃん",
+  "romaji": "-chan",
+  "meaning": "bé (gọi trẻ em sau tên)",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1009,
+  "word": "～人",
+  "kana": "じん",
+  "romaji": "-jin",
+  "meaning": "người nước ~ (vd: ベトナム人)",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1010,
+  "word": "先生",
+  "kana": "せんせい",
+  "romaji": "sensei",
+  "meaning": "thầy, cô giáo; bác sĩ (cách gọi)",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1011,
+  "word": "教師",
+  "kana": "きょうし",
+  "romaji": "kyoushi",
+  "meaning": "giáo viên (nghề nghiệp)",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1012,
+  "word": "学生",
+  "kana": "がくせい",
+  "romaji": "gakusei",
+  "meaning": "học sinh, sinh viên",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1013,
+  "word": "会社員",
+  "kana": "かいしゃいん",
+  "romaji": "kaishain",
+  "meaning": "nhân viên công ty",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1014,
+  "word": "社員",
+  "kana": "しゃいん",
+  "romaji": "shain",
+  "meaning": "nhân viên (của công ty ~)",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1015,
+  "word": "銀行員",
+  "kana": "ぎんこういん",
+  "romaji": "ginkouin",
+  "meaning": "nhân viên ngân hàng",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1016,
+  "word": "医者",
+  "kana": "いしゃ",
+  "romaji": "isha",
+  "meaning": "bác sĩ",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1017,
+  "word": "研究者",
+  "kana": "けんきゅうしゃ",
+  "romaji": "kenkyuusha",
+  "meaning": "nhà nghiên cứu",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1018,
+  "word": "エンジニア",
+  "kana": "エンジニア",
+  "romaji": "enjinia",
+  "meaning": "kỹ sư",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1019,
+  "word": "大学",
+  "kana": "だいがく",
+  "romaji": "daigaku",
+  "meaning": "trường đại học",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1020,
+  "word": "病院",
+  "kana": "びょういん",
+  "romaji": "byouin",
+  "meaning": "bệnh viện",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1021,
+  "word": "電気",
+  "kana": "でんき",
+  "romaji": "denki",
+  "meaning": "điện, đèn điện",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1022,
+  "word": "誰",
+  "kana": "だれ",
+  "romaji": "dare",
+  "meaning": "ai",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1023,
+  "word": "どなた",
+  "kana": "どなた",
+  "romaji": "donata",
+  "meaning": "vị nào (cách nói lịch sự của だれ)",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1024,
+  "word": "～歳",
+  "kana": "さい",
+  "romaji": "-sai",
+  "meaning": "~ tuổi",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1025,
+  "word": "何歳",
+  "kana": "なんさい",
+  "romaji": "nansai",
+  "meaning": "mấy tuổi",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1026,
+  "word": "おいくつ",
+  "kana": "おいくつ",
+  "romaji": "oikutsu",
+  "meaning": "bao nhiêu tuổi (lịch sự)",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1027,
+  "word": "はい",
+  "kana": "はい",
+  "romaji": "hai",
+  "meaning": "vâng, dạ",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1028,
+  "word": "いいえ",
+  "kana": "いいえ",
+  "romaji": "iie",
+  "meaning": "không",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1029,
+  "word": "失礼ですが",
+  "kana": "しつれいですが",
+  "romaji": "shitsurei desu ga",
+  "meaning": "xin lỗi, (cho tôi hỏi)…",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1030,
+  "word": "お名前は？",
+  "kana": "おなまえは？",
+  "romaji": "onamae wa?",
+  "meaning": "tên bạn là gì?",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1031,
+  "word": "初めまして",
+  "kana": "はじめまして",
+  "romaji": "hajimemashite",
+  "meaning": "rất hân hạnh được gặp bạn",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1032,
+  "word": "どうぞよろしく",
+  "kana": "どうぞよろしく",
+  "romaji": "douzo yoroshiku",
+  "meaning": "rất mong được giúp đỡ",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1033,
+  "word": "こちらは～さんです",
+  "kana": "こちらは～さんです",
+  "romaji": "kochira wa ~ san desu",
+  "meaning": "đây là anh/chị ~",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1034,
+  "word": "～から来ました",
+  "kana": "～からきました",
+  "romaji": "~ kara kimashita",
+  "meaning": "(tôi) đến từ ~",
+  "group": "Bài 1",
+  "deck": "minna"
+ },
+ {
+  "id": 1035,
+  "word": "これ",
+  "kana": "これ",
+  "romaji": "kore",
+  "meaning": "cái này (gần người nói)",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1036,
+  "word": "それ",
+  "kana": "それ",
+  "romaji": "sore",
+  "meaning": "cái đó (gần người nghe)",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1037,
+  "word": "あれ",
+  "kana": "あれ",
+  "romaji": "are",
+  "meaning": "cái kia (xa cả hai)",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1038,
+  "word": "この～",
+  "kana": "この",
+  "romaji": "kono ~",
+  "meaning": "~ này",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1039,
+  "word": "その～",
+  "kana": "その",
+  "romaji": "sono ~",
+  "meaning": "~ đó",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1040,
+  "word": "あの～",
+  "kana": "あの",
+  "romaji": "ano ~",
+  "meaning": "~ kia",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1041,
+  "word": "本",
+  "kana": "ほん",
+  "romaji": "hon",
+  "meaning": "sách",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1042,
+  "word": "辞書",
+  "kana": "じしょ",
+  "romaji": "jisho",
+  "meaning": "từ điển",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1043,
+  "word": "雑誌",
+  "kana": "ざっし",
+  "romaji": "zasshi",
+  "meaning": "tạp chí",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1044,
+  "word": "新聞",
+  "kana": "しんぶん",
+  "romaji": "shinbun",
+  "meaning": "báo",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1045,
+  "word": "ノート",
+  "kana": "ノート",
+  "romaji": "nooto",
+  "meaning": "vở",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1046,
+  "word": "手帳",
+  "kana": "てちょう",
+  "romaji": "techou",
+  "meaning": "sổ tay",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1047,
+  "word": "名刺",
+  "kana": "めいし",
+  "romaji": "meishi",
+  "meaning": "danh thiếp",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1048,
+  "word": "カード",
+  "kana": "カード",
+  "romaji": "kaado",
+  "meaning": "thẻ, thiếp",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1049,
+  "word": "鉛筆",
+  "kana": "えんぴつ",
+  "romaji": "enpitsu",
+  "meaning": "bút chì",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1050,
+  "word": "ボールペン",
+  "kana": "ボールペン",
+  "romaji": "boorupen",
+  "meaning": "bút bi",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1051,
+  "word": "シャープペンシル",
+  "kana": "シャープペンシル",
+  "romaji": "shaapu penshiru",
+  "meaning": "bút chì kim",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1052,
+  "word": "鍵",
+  "kana": "かぎ",
+  "romaji": "kagi",
+  "meaning": "chìa khoá",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1053,
+  "word": "時計",
+  "kana": "とけい",
+  "romaji": "tokei",
+  "meaning": "đồng hồ",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1054,
+  "word": "傘",
+  "kana": "かさ",
+  "romaji": "kasa",
+  "meaning": "ô, dù",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1055,
+  "word": "かばん",
+  "kana": "かばん",
+  "romaji": "kaban",
+  "meaning": "cặp, túi xách",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1056,
+  "word": "テレビ",
+  "kana": "テレビ",
+  "romaji": "terebi",
+  "meaning": "ti vi",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1057,
+  "word": "ラジオ",
+  "kana": "ラジオ",
+  "romaji": "rajio",
+  "meaning": "đài, radio",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1058,
+  "word": "カメラ",
+  "kana": "カメラ",
+  "romaji": "kamera",
+  "meaning": "máy ảnh",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1059,
+  "word": "コンピューター",
+  "kana": "コンピューター",
+  "romaji": "konpyuutaa",
+  "meaning": "máy vi tính",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1060,
+  "word": "車",
+  "kana": "くるま",
+  "romaji": "kuruma",
+  "meaning": "ô tô, xe hơi",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1061,
+  "word": "机",
+  "kana": "つくえ",
+  "romaji": "tsukue",
+  "meaning": "cái bàn",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1062,
+  "word": "椅子",
+  "kana": "いす",
+  "romaji": "isu",
+  "meaning": "cái ghế",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1063,
+  "word": "チョコレート",
+  "kana": "チョコレート",
+  "romaji": "chokoreeto",
+  "meaning": "sô-cô-la",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1064,
+  "word": "コーヒー",
+  "kana": "コーヒー",
+  "romaji": "koohii",
+  "meaning": "cà phê",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1065,
+  "word": "お土産",
+  "kana": "おみやげ",
+  "romaji": "omiyage",
+  "meaning": "quà (đặc sản khi đi xa về)",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1066,
+  "word": "英語",
+  "kana": "えいご",
+  "romaji": "eigo",
+  "meaning": "tiếng Anh",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1067,
+  "word": "日本語",
+  "kana": "にほんご",
+  "romaji": "nihongo",
+  "meaning": "tiếng Nhật",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1068,
+  "word": "～語",
+  "kana": "ご",
+  "romaji": "-go",
+  "meaning": "tiếng ~",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1069,
+  "word": "何",
+  "kana": "なん",
+  "romaji": "nan",
+  "meaning": "cái gì",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1070,
+  "word": "そう",
+  "kana": "そう",
+  "romaji": "sou",
+  "meaning": "đúng vậy, thế",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1071,
+  "word": "あのう",
+  "kana": "あのう",
+  "romaji": "anou",
+  "meaning": "à, ờ… (ngập ngừng khi bắt chuyện)",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1072,
+  "word": "どうぞ",
+  "kana": "どうぞ",
+  "romaji": "douzo",
+  "meaning": "xin mời",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1073,
+  "word": "どうも",
+  "kana": "どうも",
+  "romaji": "doumo",
+  "meaning": "cảm ơn",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1074,
+  "word": "ありがとうございます",
+  "kana": "ありがとうございます",
+  "romaji": "arigatou gozaimasu",
+  "meaning": "xin cảm ơn",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1075,
+  "word": "こちらこそよろしく",
+  "kana": "こちらこそよろしく",
+  "romaji": "kochira koso yoroshiku",
+  "meaning": "chính tôi mới mong được giúp đỡ",
+  "group": "Bài 2",
+  "deck": "minna"
+ },
+ {
+  "id": 1076,
+  "word": "ここ",
+  "kana": "ここ",
+  "romaji": "koko",
+  "meaning": "chỗ này, đây",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1077,
+  "word": "そこ",
+  "kana": "そこ",
+  "romaji": "soko",
+  "meaning": "chỗ đó, đó",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1078,
+  "word": "あそこ",
+  "kana": "あそこ",
+  "romaji": "asoko",
+  "meaning": "chỗ kia, kia",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1079,
+  "word": "どこ",
+  "kana": "どこ",
+  "romaji": "doko",
+  "meaning": "chỗ nào, đâu",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1080,
+  "word": "こちら",
+  "kana": "こちら",
+  "romaji": "kochira",
+  "meaning": "phía này, đằng này (lịch sự)",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1081,
+  "word": "そちら",
+  "kana": "そちら",
+  "romaji": "sochira",
+  "meaning": "phía đó, đằng đó (lịch sự)",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1082,
+  "word": "あちら",
+  "kana": "あちら",
+  "romaji": "achira",
+  "meaning": "phía kia, đằng kia (lịch sự)",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1083,
+  "word": "どちら",
+  "kana": "どちら",
+  "romaji": "dochira",
+  "meaning": "phía nào, đâu (lịch sự)",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1084,
+  "word": "教室",
+  "kana": "きょうしつ",
+  "romaji": "kyoushitsu",
+  "meaning": "lớp học, phòng học",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1085,
+  "word": "食堂",
+  "kana": "しょくどう",
+  "romaji": "shokudou",
+  "meaning": "nhà ăn",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1086,
+  "word": "事務所",
+  "kana": "じむしょ",
+  "romaji": "jimusho",
+  "meaning": "văn phòng",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1087,
+  "word": "会議室",
+  "kana": "かいぎしつ",
+  "romaji": "kaigishitsu",
+  "meaning": "phòng họp",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1088,
+  "word": "受付",
+  "kana": "うけつけ",
+  "romaji": "uketsuke",
+  "meaning": "bộ phận tiếp tân",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1089,
+  "word": "ロビー",
+  "kana": "ロビー",
+  "romaji": "robii",
+  "meaning": "hành lang, đại sảnh",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1090,
+  "word": "部屋",
+  "kana": "へや",
+  "romaji": "heya",
+  "meaning": "căn phòng",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1091,
+  "word": "トイレ",
+  "kana": "トイレ",
+  "romaji": "toire",
+  "meaning": "nhà vệ sinh",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1092,
+  "word": "お手洗い",
+  "kana": "おてあらい",
+  "romaji": "otearai",
+  "meaning": "nhà vệ sinh (lịch sự)",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1093,
+  "word": "階段",
+  "kana": "かいだん",
+  "romaji": "kaidan",
+  "meaning": "cầu thang",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1094,
+  "word": "エレベーター",
+  "kana": "エレベーター",
+  "romaji": "erebeetaa",
+  "meaning": "thang máy",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1095,
+  "word": "エスカレーター",
+  "kana": "エスカレーター",
+  "romaji": "esukareetaa",
+  "meaning": "thang cuốn",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1096,
+  "word": "自動販売機",
+  "kana": "じどうはんばいき",
+  "romaji": "jidou hanbaiki",
+  "meaning": "máy bán hàng tự động",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1097,
+  "word": "電話",
+  "kana": "でんわ",
+  "romaji": "denwa",
+  "meaning": "điện thoại",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1098,
+  "word": "お国",
+  "kana": "おくに",
+  "romaji": "okuni",
+  "meaning": "đất nước (của bạn)",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1099,
+  "word": "会社",
+  "kana": "かいしゃ",
+  "romaji": "kaisha",
+  "meaning": "công ty",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1100,
+  "word": "うち",
+  "kana": "うち",
+  "romaji": "uchi",
+  "meaning": "nhà",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1101,
+  "word": "靴",
+  "kana": "くつ",
+  "romaji": "kutsu",
+  "meaning": "giày",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1102,
+  "word": "ネクタイ",
+  "kana": "ネクタイ",
+  "romaji": "nekutai",
+  "meaning": "cà vạt",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1103,
+  "word": "ワイン",
+  "kana": "ワイン",
+  "romaji": "wain",
+  "meaning": "rượu vang",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1104,
+  "word": "売り場",
+  "kana": "うりば",
+  "romaji": "uriba",
+  "meaning": "quầy bán (trong cửa hàng)",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1105,
+  "word": "地下",
+  "kana": "ちか",
+  "romaji": "chika",
+  "meaning": "tầng hầm, dưới mặt đất",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1106,
+  "word": "～階",
+  "kana": "かい",
+  "romaji": "-kai",
+  "meaning": "tầng thứ ~",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1107,
+  "word": "何階",
+  "kana": "なんがい",
+  "romaji": "nangai",
+  "meaning": "tầng mấy",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1108,
+  "word": "～円",
+  "kana": "えん",
+  "romaji": "-en",
+  "meaning": "~ yên",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1109,
+  "word": "いくら",
+  "kana": "いくら",
+  "romaji": "ikura",
+  "meaning": "bao nhiêu tiền",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1110,
+  "word": "百",
+  "kana": "ひゃく",
+  "romaji": "hyaku",
+  "meaning": "một trăm",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1111,
+  "word": "千",
+  "kana": "せん",
+  "romaji": "sen",
+  "meaning": "một nghìn",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1112,
+  "word": "万",
+  "kana": "まん",
+  "romaji": "man",
+  "meaning": "mười nghìn (vạn)",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1113,
+  "word": "すみません",
+  "kana": "すみません",
+  "romaji": "sumimasen",
+  "meaning": "xin lỗi; làm ơn",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1114,
+  "word": "見せてください",
+  "kana": "みせてください",
+  "romaji": "misete kudasai",
+  "meaning": "cho tôi xem",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1115,
+  "word": "じゃ",
+  "kana": "じゃ",
+  "romaji": "ja",
+  "meaning": "thế thì, vậy thì",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1116,
+  "word": "～をください",
+  "kana": "～をください",
+  "romaji": "~ o kudasai",
+  "meaning": "cho tôi ~ (lấy cái ~)",
+  "group": "Bài 3",
+  "deck": "minna"
+ },
+ {
+  "id": 1117,
+  "word": "起きます",
+  "kana": "おきます",
+  "romaji": "okimasu",
+  "meaning": "thức dậy",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1118,
+  "word": "寝ます",
+  "kana": "ねます",
+  "romaji": "nemasu",
+  "meaning": "ngủ, đi ngủ",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1119,
+  "word": "働きます",
+  "kana": "はたらきます",
+  "romaji": "hatarakimasu",
+  "meaning": "làm việc",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1120,
+  "word": "休みます",
+  "kana": "やすみます",
+  "romaji": "yasumimasu",
+  "meaning": "nghỉ, nghỉ ngơi",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1121,
+  "word": "勉強します",
+  "kana": "べんきょうします",
+  "romaji": "benkyou shimasu",
+  "meaning": "học",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1122,
+  "word": "終わります",
+  "kana": "おわります",
+  "romaji": "owarimasu",
+  "meaning": "kết thúc, xong",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1123,
+  "word": "デパート",
+  "kana": "デパート",
+  "romaji": "depaato",
+  "meaning": "cửa hàng bách hoá",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1124,
+  "word": "銀行",
+  "kana": "ぎんこう",
+  "romaji": "ginkou",
+  "meaning": "ngân hàng",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1125,
+  "word": "郵便局",
+  "kana": "ゆうびんきょく",
+  "romaji": "yuubinkyoku",
+  "meaning": "bưu điện",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1126,
+  "word": "図書館",
+  "kana": "としょかん",
+  "romaji": "toshokan",
+  "meaning": "thư viện",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1127,
+  "word": "美術館",
+  "kana": "びじゅつかん",
+  "romaji": "bijutsukan",
+  "meaning": "bảo tàng mỹ thuật",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1128,
+  "word": "今",
+  "kana": "いま",
+  "romaji": "ima",
+  "meaning": "bây giờ",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1129,
+  "word": "～時",
+  "kana": "じ",
+  "romaji": "-ji",
+  "meaning": "~ giờ",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1130,
+  "word": "～分",
+  "kana": "ふん",
+  "romaji": "-fun",
+  "meaning": "~ phút (ふん / ぷん)",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1131,
+  "word": "半",
+  "kana": "はん",
+  "romaji": "han",
+  "meaning": "rưỡi, một nửa",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1132,
+  "word": "何時",
+  "kana": "なんじ",
+  "romaji": "nanji",
+  "meaning": "mấy giờ",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1133,
+  "word": "何分",
+  "kana": "なんぷん",
+  "romaji": "nanpun",
+  "meaning": "mấy phút",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1134,
+  "word": "午前",
+  "kana": "ごぜん",
+  "romaji": "gozen",
+  "meaning": "buổi sáng, sáng (AM)",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1135,
+  "word": "午後",
+  "kana": "ごご",
+  "romaji": "gogo",
+  "meaning": "buổi chiều, chiều (PM)",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1136,
+  "word": "朝",
+  "kana": "あさ",
+  "romaji": "asa",
+  "meaning": "buổi sáng",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1137,
+  "word": "昼",
+  "kana": "ひる",
+  "romaji": "hiru",
+  "meaning": "buổi trưa",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1138,
+  "word": "晩",
+  "kana": "ばん",
+  "romaji": "ban",
+  "meaning": "buổi tối",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1139,
+  "word": "夜",
+  "kana": "よる",
+  "romaji": "yoru",
+  "meaning": "ban đêm, buổi tối",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1140,
+  "word": "一昨日",
+  "kana": "おととい",
+  "romaji": "ototoi",
+  "meaning": "hôm kia",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1141,
+  "word": "昨日",
+  "kana": "きのう",
+  "romaji": "kinou",
+  "meaning": "hôm qua",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1142,
+  "word": "今日",
+  "kana": "きょう",
+  "romaji": "kyou",
+  "meaning": "hôm nay",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1143,
+  "word": "明日",
+  "kana": "あした",
+  "romaji": "ashita",
+  "meaning": "ngày mai",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1144,
+  "word": "明後日",
+  "kana": "あさって",
+  "romaji": "asatte",
+  "meaning": "ngày kia",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1145,
+  "word": "今朝",
+  "kana": "けさ",
+  "romaji": "kesa",
+  "meaning": "sáng nay",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1146,
+  "word": "今晩",
+  "kana": "こんばん",
+  "romaji": "konban",
+  "meaning": "tối nay",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1147,
+  "word": "休み",
+  "kana": "やすみ",
+  "romaji": "yasumi",
+  "meaning": "nghỉ, ngày nghỉ",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1148,
+  "word": "昼休み",
+  "kana": "ひるやすみ",
+  "romaji": "hiruyasumi",
+  "meaning": "nghỉ trưa",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1149,
+  "word": "試験",
+  "kana": "しけん",
+  "romaji": "shiken",
+  "meaning": "kỳ thi, bài thi",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1150,
+  "word": "会議",
+  "kana": "かいぎ",
+  "romaji": "kaigi",
+  "meaning": "cuộc họp",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1151,
+  "word": "映画",
+  "kana": "えいが",
+  "romaji": "eiga",
+  "meaning": "phim, điện ảnh",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1152,
+  "word": "毎朝",
+  "kana": "まいあさ",
+  "romaji": "maiasa",
+  "meaning": "mỗi sáng",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1153,
+  "word": "毎晩",
+  "kana": "まいばん",
+  "romaji": "maiban",
+  "meaning": "mỗi tối",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1154,
+  "word": "毎日",
+  "kana": "まいにち",
+  "romaji": "mainichi",
+  "meaning": "mỗi ngày, hằng ngày",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1155,
+  "word": "月曜日",
+  "kana": "げつようび",
+  "romaji": "getsuyoubi",
+  "meaning": "thứ Hai",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1156,
+  "word": "火曜日",
+  "kana": "かようび",
+  "romaji": "kayoubi",
+  "meaning": "thứ Ba",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1157,
+  "word": "水曜日",
+  "kana": "すいようび",
+  "romaji": "suiyoubi",
+  "meaning": "thứ Tư",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1158,
+  "word": "木曜日",
+  "kana": "もくようび",
+  "romaji": "mokuyoubi",
+  "meaning": "thứ Năm",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1159,
+  "word": "金曜日",
+  "kana": "きんようび",
+  "romaji": "kin'youbi",
+  "meaning": "thứ Sáu",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1160,
+  "word": "土曜日",
+  "kana": "どようび",
+  "romaji": "doyoubi",
+  "meaning": "thứ Bảy",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1161,
+  "word": "日曜日",
+  "kana": "にちようび",
+  "romaji": "nichiyoubi",
+  "meaning": "Chủ nhật",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1162,
+  "word": "何曜日",
+  "kana": "なんようび",
+  "romaji": "nan'youbi",
+  "meaning": "thứ mấy",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1163,
+  "word": "～から",
+  "kana": "～から",
+  "romaji": "~ kara",
+  "meaning": "từ ~",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1164,
+  "word": "～まで",
+  "kana": "～まで",
+  "romaji": "~ made",
+  "meaning": "đến ~",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1165,
+  "word": "番号",
+  "kana": "ばんごう",
+  "romaji": "bangou",
+  "meaning": "số (điện thoại, phòng…)",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1166,
+  "word": "何番",
+  "kana": "なんばん",
+  "romaji": "nanban",
+  "meaning": "số mấy",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1167,
+  "word": "大変ですね",
+  "kana": "たいへんですね",
+  "romaji": "taihen desu ne",
+  "meaning": "vất vả nhỉ",
+  "group": "Bài 4",
+  "deck": "minna"
+ },
+ {
+  "id": 1168,
+  "word": "行きます",
+  "kana": "いきます",
+  "romaji": "ikimasu",
+  "meaning": "đi",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1169,
+  "word": "来ます",
+  "kana": "きます",
+  "romaji": "kimasu",
+  "meaning": "đến",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1170,
+  "word": "帰ります",
+  "kana": "かえります",
+  "romaji": "kaerimasu",
+  "meaning": "về",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1171,
+  "word": "学校",
+  "kana": "がっこう",
+  "romaji": "gakkou",
+  "meaning": "trường học",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1172,
+  "word": "スーパー",
+  "kana": "スーパー",
+  "romaji": "suupaa",
+  "meaning": "siêu thị",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1173,
+  "word": "駅",
+  "kana": "えき",
+  "romaji": "eki",
+  "meaning": "nhà ga",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1174,
+  "word": "飛行機",
+  "kana": "ひこうき",
+  "romaji": "hikouki",
+  "meaning": "máy bay",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1175,
+  "word": "船",
+  "kana": "ふね",
+  "romaji": "fune",
+  "meaning": "tàu thuỷ, thuyền",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1176,
+  "word": "電車",
+  "kana": "でんしゃ",
+  "romaji": "densha",
+  "meaning": "tàu điện",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1177,
+  "word": "地下鉄",
+  "kana": "ちかてつ",
+  "romaji": "chikatetsu",
+  "meaning": "tàu điện ngầm",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1178,
+  "word": "新幹線",
+  "kana": "しんかんせん",
+  "romaji": "shinkansen",
+  "meaning": "tàu cao tốc Shinkansen",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1179,
+  "word": "バス",
+  "kana": "バス",
+  "romaji": "basu",
+  "meaning": "xe buýt",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1180,
+  "word": "タクシー",
+  "kana": "タクシー",
+  "romaji": "takushii",
+  "meaning": "tắc-xi",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1181,
+  "word": "自転車",
+  "kana": "じてんしゃ",
+  "romaji": "jitensha",
+  "meaning": "xe đạp",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1182,
+  "word": "歩いて",
+  "kana": "あるいて",
+  "romaji": "aruite",
+  "meaning": "đi bộ",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1183,
+  "word": "人",
+  "kana": "ひと",
+  "romaji": "hito",
+  "meaning": "người",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1184,
+  "word": "友達",
+  "kana": "ともだち",
+  "romaji": "tomodachi",
+  "meaning": "bạn, bạn bè",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1185,
+  "word": "彼",
+  "kana": "かれ",
+  "romaji": "kare",
+  "meaning": "anh ấy; bạn trai",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1186,
+  "word": "彼女",
+  "kana": "かのじょ",
+  "romaji": "kanojo",
+  "meaning": "cô ấy; bạn gái",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1187,
+  "word": "家族",
+  "kana": "かぞく",
+  "romaji": "kazoku",
+  "meaning": "gia đình",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1188,
+  "word": "一人で",
+  "kana": "ひとりで",
+  "romaji": "hitori de",
+  "meaning": "một mình",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1189,
+  "word": "先週",
+  "kana": "せんしゅう",
+  "romaji": "senshuu",
+  "meaning": "tuần trước",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1190,
+  "word": "今週",
+  "kana": "こんしゅう",
+  "romaji": "konshuu",
+  "meaning": "tuần này",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1191,
+  "word": "来週",
+  "kana": "らいしゅう",
+  "romaji": "raishuu",
+  "meaning": "tuần sau",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1192,
+  "word": "先月",
+  "kana": "せんげつ",
+  "romaji": "sengetsu",
+  "meaning": "tháng trước",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1193,
+  "word": "今月",
+  "kana": "こんげつ",
+  "romaji": "kongetsu",
+  "meaning": "tháng này",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1194,
+  "word": "来月",
+  "kana": "らいげつ",
+  "romaji": "raigetsu",
+  "meaning": "tháng sau",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1195,
+  "word": "去年",
+  "kana": "きょねん",
+  "romaji": "kyonen",
+  "meaning": "năm ngoái",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1196,
+  "word": "今年",
+  "kana": "ことし",
+  "romaji": "kotoshi",
+  "meaning": "năm nay",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1197,
+  "word": "来年",
+  "kana": "らいねん",
+  "romaji": "rainen",
+  "meaning": "năm sau",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1198,
+  "word": "～年",
+  "kana": "ねん",
+  "romaji": "-nen",
+  "meaning": "năm ~",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1199,
+  "word": "何年",
+  "kana": "なんねん",
+  "romaji": "nannen",
+  "meaning": "năm nào; mấy năm",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1200,
+  "word": "～月",
+  "kana": "がつ",
+  "romaji": "-gatsu",
+  "meaning": "tháng ~",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1201,
+  "word": "何月",
+  "kana": "なんがつ",
+  "romaji": "nangatsu",
+  "meaning": "tháng mấy",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1202,
+  "word": "一日",
+  "kana": "ついたち",
+  "romaji": "tsuitachi",
+  "meaning": "ngày mồng 1",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1203,
+  "word": "二日",
+  "kana": "ふつか",
+  "romaji": "futsuka",
+  "meaning": "ngày 2; 2 ngày",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1204,
+  "word": "三日",
+  "kana": "みっか",
+  "romaji": "mikka",
+  "meaning": "ngày 3; 3 ngày",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1205,
+  "word": "四日",
+  "kana": "よっか",
+  "romaji": "yokka",
+  "meaning": "ngày 4; 4 ngày",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1206,
+  "word": "五日",
+  "kana": "いつか",
+  "romaji": "itsuka",
+  "meaning": "ngày 5; 5 ngày",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1207,
+  "word": "六日",
+  "kana": "むいか",
+  "romaji": "muika",
+  "meaning": "ngày 6; 6 ngày",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1208,
+  "word": "七日",
+  "kana": "なのか",
+  "romaji": "nanoka",
+  "meaning": "ngày 7; 7 ngày",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1209,
+  "word": "八日",
+  "kana": "ようか",
+  "romaji": "youka",
+  "meaning": "ngày 8; 8 ngày",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1210,
+  "word": "九日",
+  "kana": "ここのか",
+  "romaji": "kokonoka",
+  "meaning": "ngày 9; 9 ngày",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1211,
+  "word": "十日",
+  "kana": "とおか",
+  "romaji": "tooka",
+  "meaning": "ngày 10; 10 ngày",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1212,
+  "word": "十四日",
+  "kana": "じゅうよっか",
+  "romaji": "juuyokka",
+  "meaning": "ngày 14; 14 ngày",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1213,
+  "word": "二十日",
+  "kana": "はつか",
+  "romaji": "hatsuka",
+  "meaning": "ngày 20; 20 ngày",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1214,
+  "word": "二十四日",
+  "kana": "にじゅうよっか",
+  "romaji": "nijuuyokka",
+  "meaning": "ngày 24; 24 ngày",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1215,
+  "word": "～日",
+  "kana": "にち",
+  "romaji": "-nichi",
+  "meaning": "ngày ~; ~ ngày",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1216,
+  "word": "何日",
+  "kana": "なんにち",
+  "romaji": "nannichi",
+  "meaning": "ngày mấy; mấy ngày",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1217,
+  "word": "いつ",
+  "kana": "いつ",
+  "romaji": "itsu",
+  "meaning": "bao giờ, khi nào",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1218,
+  "word": "誕生日",
+  "kana": "たんじょうび",
+  "romaji": "tanjoubi",
+  "meaning": "sinh nhật",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1219,
+  "word": "普通",
+  "kana": "ふつう",
+  "romaji": "futsuu",
+  "meaning": "tàu thường (dừng mọi ga)",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1220,
+  "word": "急行",
+  "kana": "きゅうこう",
+  "romaji": "kyuukou",
+  "meaning": "tàu tốc hành",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1221,
+  "word": "特急",
+  "kana": "とっきゅう",
+  "romaji": "tokkyuu",
+  "meaning": "tàu tốc hành đặc biệt",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1222,
+  "word": "次の",
+  "kana": "つぎの",
+  "romaji": "tsugi no",
+  "meaning": "tiếp theo",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1223,
+  "word": "～番線",
+  "kana": "ばんせん",
+  "romaji": "-bansen",
+  "meaning": "sân ga số ~",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1224,
+  "word": "どういたしまして",
+  "kana": "どういたしまして",
+  "romaji": "dou itashimashite",
+  "meaning": "không có gì",
+  "group": "Bài 5",
+  "deck": "minna"
+ },
+ {
+  "id": 1225,
+  "word": "食べます",
+  "kana": "たべます",
+  "romaji": "tabemasu",
+  "meaning": "ăn",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1226,
+  "word": "飲みます",
+  "kana": "のみます",
+  "romaji": "nomimasu",
+  "meaning": "uống",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1227,
+  "word": "吸います",
+  "kana": "すいます",
+  "romaji": "suimasu",
+  "meaning": "hút (thuốc lá)",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1228,
+  "word": "見ます",
+  "kana": "みます",
+  "romaji": "mimasu",
+  "meaning": "xem, nhìn",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1229,
+  "word": "聞きます",
+  "kana": "ききます",
+  "romaji": "kikimasu",
+  "meaning": "nghe",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1230,
+  "word": "読みます",
+  "kana": "よみます",
+  "romaji": "yomimasu",
+  "meaning": "đọc",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1231,
+  "word": "書きます",
+  "kana": "かきます",
+  "romaji": "kakimasu",
+  "meaning": "viết; vẽ",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1232,
+  "word": "買います",
+  "kana": "かいます",
+  "romaji": "kaimasu",
+  "meaning": "mua",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1233,
+  "word": "撮ります",
+  "kana": "とります",
+  "romaji": "torimasu",
+  "meaning": "chụp (ảnh)",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1234,
+  "word": "します",
+  "kana": "します",
+  "romaji": "shimasu",
+  "meaning": "làm, chơi",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1235,
+  "word": "会います",
+  "kana": "あいます",
+  "romaji": "aimasu",
+  "meaning": "gặp (bạn)",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1236,
+  "word": "ご飯",
+  "kana": "ごはん",
+  "romaji": "gohan",
+  "meaning": "cơm; bữa ăn",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1237,
+  "word": "朝ご飯",
+  "kana": "あさごはん",
+  "romaji": "asagohan",
+  "meaning": "bữa sáng",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1238,
+  "word": "昼ご飯",
+  "kana": "ひるごはん",
+  "romaji": "hirugohan",
+  "meaning": "bữa trưa",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1239,
+  "word": "晩ご飯",
+  "kana": "ばんごはん",
+  "romaji": "bangohan",
+  "meaning": "bữa tối",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1240,
+  "word": "パン",
+  "kana": "パン",
+  "romaji": "pan",
+  "meaning": "bánh mì",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1241,
+  "word": "卵",
+  "kana": "たまご",
+  "romaji": "tamago",
+  "meaning": "trứng",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1242,
+  "word": "肉",
+  "kana": "にく",
+  "romaji": "niku",
+  "meaning": "thịt",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1243,
+  "word": "魚",
+  "kana": "さかな",
+  "romaji": "sakana",
+  "meaning": "cá",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1244,
+  "word": "野菜",
+  "kana": "やさい",
+  "romaji": "yasai",
+  "meaning": "rau",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1245,
+  "word": "果物",
+  "kana": "くだもの",
+  "romaji": "kudamono",
+  "meaning": "hoa quả, trái cây",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1246,
+  "word": "水",
+  "kana": "みず",
+  "romaji": "mizu",
+  "meaning": "nước",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1247,
+  "word": "お茶",
+  "kana": "おちゃ",
+  "romaji": "ocha",
+  "meaning": "trà (nói chung), trà xanh",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1248,
+  "word": "紅茶",
+  "kana": "こうちゃ",
+  "romaji": "koucha",
+  "meaning": "hồng trà",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1249,
+  "word": "牛乳",
+  "kana": "ぎゅうにゅう",
+  "romaji": "gyuunyuu",
+  "meaning": "sữa bò",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1250,
+  "word": "ジュース",
+  "kana": "ジュース",
+  "romaji": "juusu",
+  "meaning": "nước hoa quả",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1251,
+  "word": "ビール",
+  "kana": "ビール",
+  "romaji": "biiru",
+  "meaning": "bia",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1252,
+  "word": "お酒",
+  "kana": "おさけ",
+  "romaji": "osake",
+  "meaning": "rượu (sake)",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1253,
+  "word": "たばこ",
+  "kana": "たばこ",
+  "romaji": "tabako",
+  "meaning": "thuốc lá",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1254,
+  "word": "手紙",
+  "kana": "てがみ",
+  "romaji": "tegami",
+  "meaning": "thư",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1255,
+  "word": "レポート",
+  "kana": "レポート",
+  "romaji": "repooto",
+  "meaning": "báo cáo",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1256,
+  "word": "写真",
+  "kana": "しゃしん",
+  "romaji": "shashin",
+  "meaning": "ảnh",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1257,
+  "word": "ビデオ",
+  "kana": "ビデオ",
+  "romaji": "bideo",
+  "meaning": "video",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1258,
+  "word": "店",
+  "kana": "みせ",
+  "romaji": "mise",
+  "meaning": "cửa hàng, quán",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1259,
+  "word": "庭",
+  "kana": "にわ",
+  "romaji": "niwa",
+  "meaning": "vườn",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1260,
+  "word": "宿題",
+  "kana": "しゅくだい",
+  "romaji": "shukudai",
+  "meaning": "bài tập về nhà",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1261,
+  "word": "テニス",
+  "kana": "テニス",
+  "romaji": "tenisu",
+  "meaning": "quần vợt",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1262,
+  "word": "サッカー",
+  "kana": "サッカー",
+  "romaji": "sakkaa",
+  "meaning": "bóng đá",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1263,
+  "word": "お花見",
+  "kana": "おはなみ",
+  "romaji": "ohanami",
+  "meaning": "ngắm hoa anh đào",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1264,
+  "word": "何",
+  "kana": "なに",
+  "romaji": "nani",
+  "meaning": "cái gì",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1265,
+  "word": "一緒に",
+  "kana": "いっしょに",
+  "romaji": "issho ni",
+  "meaning": "cùng nhau",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1266,
+  "word": "ちょっと",
+  "kana": "ちょっと",
+  "romaji": "chotto",
+  "meaning": "một chút",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1267,
+  "word": "いつも",
+  "kana": "いつも",
+  "romaji": "itsumo",
+  "meaning": "luôn luôn, lúc nào cũng",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1268,
+  "word": "時々",
+  "kana": "ときどき",
+  "romaji": "tokidoki",
+  "meaning": "thỉnh thoảng",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1269,
+  "word": "それから",
+  "kana": "それから",
+  "romaji": "sorekara",
+  "meaning": "sau đó, tiếp theo",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1270,
+  "word": "ええ",
+  "kana": "ええ",
+  "romaji": "ee",
+  "meaning": "vâng, ừ",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1271,
+  "word": "いいですね",
+  "kana": "いいですね",
+  "romaji": "ii desu ne",
+  "meaning": "hay nhỉ, được đấy",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1272,
+  "word": "分かりました",
+  "kana": "わかりました",
+  "romaji": "wakarimashita",
+  "meaning": "tôi hiểu rồi",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1273,
+  "word": "何ですか",
+  "kana": "なんですか",
+  "romaji": "nan desu ka",
+  "meaning": "có gì thế ạ? (khi được gọi)",
+  "group": "Bài 6",
+  "deck": "minna"
+ },
+ {
+  "id": 1274,
+  "word": "じゃ、また明日",
+  "kana": "じゃ、またあした",
+  "romaji": "ja, mata ashita",
+  "meaning": "hẹn gặp lại ngày mai",
+  "group": "Bài 6",
+  "deck": "minna"
  }
 ]
